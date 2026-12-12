@@ -1,0 +1,6 @@
+{
+  "name": "MyPrivateTutor.com",
+  "description": "A digital educational marketplace where students, teachers, and tutors buy and sell verified study materials, handwritten notes, slide decks, and exam guides.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
